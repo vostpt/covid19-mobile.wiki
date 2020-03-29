@@ -1,5 +1,3 @@
-# covid19-mobile wiki
-
 Welcome to the covid19-mobile wiki!
 
 This is the repository for the **"EstamosOn - Covid19"** Flutter app, requested by [DGS](https://www.dgs.pt), and made in partnership with VOST Portugal and Flutter Portugal.
