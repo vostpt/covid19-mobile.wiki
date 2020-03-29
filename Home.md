@@ -5,7 +5,7 @@ Welcome to the covid19-mobile wiki!
 This is the repository for the "EstamosOn - Covid19" Flutter app, requested by DGS (link dgs), and made in partnership with VOST Portugal and Flutter Portugal
 The application was made after website (url) made by VOST where it gets all the information from.
 
-1. [How to contribute]()
-2. [Branch rules]()
-3. [Picking issues]()
-4. [Creating a Pull Request]()
+* [How to contribute]()
+* [Branch rules]()
+* [Picking issues]()
+* [Creating a Pull Request]()
