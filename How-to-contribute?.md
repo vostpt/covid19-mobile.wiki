@@ -1,5 +1,3 @@
-# How to contribute?
-
 You can always feel free to join us in this project and be part of it. We actually welcome you to do so.
 However, there are some rules that you **_must_** follow in order to get the things right:
 
